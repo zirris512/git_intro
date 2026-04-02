@@ -1,1 +1,2 @@
 Brentleigh Edwards
+edwabren@oregonstate.edu
